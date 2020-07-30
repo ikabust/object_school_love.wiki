@@ -2,6 +2,11 @@
 
 ## 基本操作
 
+### データ
+```
+git clone https://github.com/ikabust/object_school_love/invitations
+```
+
 ### 変更部分の確認
 ```
 $ git fetch
