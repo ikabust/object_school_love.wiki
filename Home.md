@@ -6,12 +6,15 @@
 ```
 git clone https://github.com/ikabust/object_school_love/invitations
 ```
+### ブランチの作成
+```
+git branch 名前
+```
 
 ### 変更部分の確認
 ```
 $ git fetch
 ```
-### 
 
 ### init取り消し
 ```
